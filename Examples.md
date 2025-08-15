@@ -53,7 +53,7 @@ Textures:
 
 # Racial Diversity
 
-How about we give each race some unique flaire:
+How about we give each race some unique flaire.
 
 ```yaml
 Target:
@@ -69,7 +69,7 @@ Sliders:
 
 # All Random
 
-And whatever is left can just grab whatever is public:
+And whatever is left can just grab whatever is public.
 
 ```yaml
 Target:
