@@ -1,6 +1,6 @@
 # Player Only
 
-This is a config which would affect only the player, effectively reproducing the effect of [Unique Character](https://www.nexusmods.com/skyrimspecialedition/mods/3006), without the downside of mismatched armor.
+This is a config which would affect only the player, effectively reproducing the behavior of [Unique Character](https://www.nexusmods.com/skyrimspecialedition/mods/3006), without the downside of mismatching body shapes when wearing armor.
 
 ```yaml
 Target:
