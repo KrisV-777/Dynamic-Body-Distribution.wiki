@@ -43,7 +43,7 @@ Sliders:
 
 Vampires are by nature a little more on the pale site, so make sure they use a pale skin texture to properly accommodate that.
 
-```
+```yaml
 Target:
   Keyword:
     - 0x000A82BB|Skyrim.esm # Vampire
@@ -55,7 +55,7 @@ Textures:
 
 How about we give each race some unique flaire:
 
-```
+```yaml
 Target:
   Keyword:
     - 00013746|Skyrim.esm # NordRace
