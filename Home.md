@@ -38,7 +38,7 @@ To register body textures in DBD:
 
 *   A texture profile must contain exactly one folder with the body texture set. If more than one is present, split them into multiple profiles.
     
-*   Names starting with `.` are **private** and will be excluded from random selection.
+*   Names starting with `.` are **private** and will be excluded from wildcard selection.
     
 ## Bodyslide Presets
 
@@ -59,11 +59,11 @@ To register Bodyslide presets:
 
 ⚠️ **Important rules:**
 
-*   The `.xml` filename is used as the preset name in configs — choose descriptive names.
+*   The `.xml` filename is used as the preset name in configs; choose descriptive names.
     
 *   Regenerate all Bodyslide outputs using the **Zero Slider** default preset to ensure morphs work correctly.
     
-*   Names starting with `.` are **private** and excluded from random selection.
+*   Names starting with `.` are **private** and excluded from wildcard selection.
  
 
 # Configuration Files
