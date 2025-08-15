@@ -1,7 +1,5 @@
 Dynamic Body Distribution (DBD) is a **config-driven framework** that allows dynamically altering body morphs and textures of every (humanoid) actor in the game. In this wiki we will go over the general setup to use the framework and how to write the necessary configurations that control which characters get which morphs/textures.
 
-- - -
-
 # Setup
 
 Before anything else, ensure you have readily available:
