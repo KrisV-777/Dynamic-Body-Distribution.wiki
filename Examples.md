@@ -1,0 +1,84 @@
+# Player Only
+
+This is a config which would affect only the player, effectively reproducing the effect of [Unique Character](https://www.nexusmods.com/skyrimspecialedition/mods/3006), without the downside of mismatched armor.
+
+```yaml
+Target:
+  Reference:
+    - 0x14|Skyrim.esm
+Sliders:
+  - Player_Preset
+Textures:
+  - Diamond_Skin
+```
+
+# Distinct Guards
+
+`0x0002BE3B|Skyrim.esm` is the faction all Guards are using to enable their crime dialogue. Thus, we can use this faction to filter for all guards and give them a unique texture and a set of slider sets. You could use this to, for example, give every guard a muscular normal map, while leaving other NPCs with a smooth body texture.  
+Note how we use 2 distinct texture sets, one for female and one for male guards respectively.
+
+```yaml
+Target:
+  Faction:
+    - 0x0002BE3B|Skyrim.esm  # GuardDialogueFaction
+Textures:
+  - Muscular_Male
+  - Muscular_Female
+```
+
+# Chubby Housecarls
+
+Those lazy politicians would never go out for a walk now, would they? Let's give them a body more suitable to their life style >:).
+
+```yaml
+Target:
+  Faction:
+    - 0x0005091F|Skyrim.esm  # JobHousecarlFaction
+Sliders:
+  - Chubby_Male
+  - Chubby_Female
+```
+
+# Pale Vampires
+
+Vampires are by nature a little more on the pale site, so make sure they use a pale skin texture to properly accommodate that.
+
+```
+Target:
+  Keyword:
+    - 0x000A82BB|Skyrim.esm # Vampire
+Textures:
+  - Pale_Skin
+```
+
+# Racial Diversity
+
+How about we give each race some unique flaire:
+
+```
+Target:
+  Keyword:
+    - 00013746|Skyrim.esm # NordRace
+Texture:
+  - Nord_Skin
+Sliders:
+  - Tall_And_Strong
+  - Just_Tall
+  - Very_Wide
+```
+
+# All Random
+
+And whatever is left can just grab whatever is public:
+
+```yaml
+Target:
+  Reference:
+    - *
+Sliders:
+  - *
+Textures:
+  - *
+```
+
+
