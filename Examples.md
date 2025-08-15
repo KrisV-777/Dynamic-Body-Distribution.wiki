@@ -58,14 +58,26 @@ How about we give each race some unique flaire.
 ```yaml
 Target:
   Race:
-    - 00013746|Skyrim.esm # NordRace
-Texture:
+    - 0x00013746|Skyrim.esm # NordRace
+Textures:
   - Nord_Skin
 Sliders:
   - Tall_And_Strong
   - Just_Tall
   - Very_Wide
 ```
+
+How about we give our Reptilian friends some diversity in their scales? I'm too lazy to just list every single Skin Texture for them here, so let's have them use one randomly from the public. This also makes maintaining the config easier, as newly added options won't have to be listed here explicitly.
+
+```yaml
+Target:
+  Race:
+    - 0x00013740|Skyrim.esm  # ArgonianRace
+    - 0x0008883A|Skyrim.esm  # ArgonianRaceVampire
+Textures:
+  - *
+```
+
 
 # All Random
 
