@@ -57,7 +57,7 @@ How about we give each race some unique flaire:
 
 ```yaml
 Target:
-  Keyword:
+  Race:
     - 00013746|Skyrim.esm # NordRace
 Texture:
   - Nord_Skin
