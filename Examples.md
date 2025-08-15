@@ -28,7 +28,7 @@ Textures:
 
 # Chubby Housecarls
 
-Those lazy politicians would never go out for a walk now, would they? Let's give them a body more suitable to their life style >:).
+Those lazy politicians would never go out for a walk now, would they? Let's give them a body more suitable to their life style.
 
 ```yaml
 Target:
