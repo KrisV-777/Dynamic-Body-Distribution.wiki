@@ -28,8 +28,6 @@ After copying, you should find the texture in: `<dbd_config_mod>/textures/dbd/<t
 ⚠️ **Important rules:**
 
 *   The name of the profile is used to refer to the textures in configs; choose descriptive names.
-
-*   A texture profile must contain exactly one folder with the body texture set. If more than one is present, split them into multiple profiles.
     
 *   Names starting with `.` are **private** and will be excluded from wildcard selection.
     
