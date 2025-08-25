@@ -17,17 +17,12 @@ To register body textures in DBD:
 
 1.  Open the texture mod folder in your file explorer.
     
-2.  Inside it, locate:
+2.  Inside it, open the `textures` folder
     
-    `textures/actors/character`
-    
-3.  This folder usually contains subfolders with `.dds` texture files.
-    
-4.  Copy **all** of these texture subfolders into:
-    
-    `textures/DBD/<texture_profile>`
-    
-    Replace `<texture_profile>` with a name of your choice.
+3.  Copy **all** files in this folder to: `textures/DBD/<texture_profile>`
+    - Replace `<texture_profile>` with a name of your choice.
+    - *Example*: `femalebody_1.dds` is usually located in `<texture mod>/textures/actors/character/female/`.  
+After copying, you should find the texture in: `<dbd config mod>/textures/dbd/<texture_profile>/actors/character/female/`
     
 
 ⚠️ **Important rules:**
@@ -77,9 +72,7 @@ Configuration files define:
 
 To create one:
 
-1.  Go to:
-    
-    `Data/SKSE/DBD/Configurations`
+1.  Go to: `Data/SKSE/DBD/Configurations`
     
 2.  Create a new `.yml` file — name it however you want.
     
