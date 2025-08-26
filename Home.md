@@ -134,11 +134,11 @@ For every main sector (`Target/Reference`, `Sliders`, `Textures`), it is possibl
 ```yaml
 Target:
   Reference:
-    - *
+    - "*"
 Sliders:
-  - *
+  - "*"
 Textures:
-  - *
+  - "*"
 ```
 
 Using a Wildcard changes the behavior as follows:
