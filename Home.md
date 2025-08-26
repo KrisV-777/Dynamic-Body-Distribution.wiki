@@ -31,7 +31,7 @@ To register Bodyslide presets:
 
 1. If not done already, download and install or locate the location of your personal BodySlide preset.
 2. Open your Preset mod and navigate to `CalienteTools\BodySlide\SliderPresets` to locate the `preset.xml` file of the preset you want to use.
-3. Copy it into either `Data/SKSE/DBD/Female` or `Data/SKSE/DBD/Male` (depending on the sex the preset is intended for).
+3. Copy it into either `Data/SKSE/DBD/Sliders/Female` or `Data/SKSE/DBD/Sliders/Male` (depending on the sex the preset is intended for).
 
 ⚠️ **Important rules:**
 
