@@ -72,7 +72,7 @@ To create one:
 
 1.  Go to: `Data/SKSE/DBD/Configurations`
     
-2.  Create a new `.yml` file — name it however you want.
+2.  Create a new `.yml` file; name it however you want.
     
 3.  You can have multiple configuration files, e.g.:
     
@@ -123,7 +123,7 @@ An actor is affected if **any** of these conditions match.
 | Faction | Matches all actors in this faction. |
 | Race | Matches actors with this face preset. |
 
-> You can combine multiple condition types — if any match, the config applies.  
+> You can combine multiple condition types; if any match, the config applies.  
 > If more than one config matches some Actor, then the config used is unspecified.
 
 ### **Sliders**
