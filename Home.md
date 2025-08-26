@@ -2,86 +2,59 @@ Dynamic Body Distribution (DBD) is a **config-driven framework** that allows dyn
 
 # Setup
 
-Before anything else, ensure you have readily available:
-
-*   **Skin Textures**
-    
-*   **Bodyslide presets**
-    
-
-You can download both from Nexus Mods and install them normally using your preferred mod manager.
+* Install [Dynamic Body Distribution](https://www.nexusmods.com/skyrimspecialedition/mods/157779) with your preferred mod manager.
+* Create an empty mod to store DBD textures and bodyslide presets in.
+* Ensure to have decided on Skin Textures and BodySlide presets you want to use.
 
 ## Textures
 
 To register body textures in DBD:
 
-1.  Open the texture mod folder in your file explorer.
-    
-2.  Inside it, open the `textures` folder
-    
+1.  If not done already, download and install your texture mod of choice (e.g. [Fair Skin Complexion](https://www.nexusmods.com/skyrimspecialedition/mods/798)).
+    - You do not need to enable the mod in your mod manager, we only need the files and file structure.
+    - You can install the same texture mod with different options each and use all of them at the same time (for different NPC) using DBD.
+2.  Open the mod in your file explorer, and navigate to the `textures` folder.
 3.  Copy **all** files in this folder to: `textures/DBD/<texture_profile>`
     - Replace `<texture_profile>` with a name of your choice.
     - *Example*: `femalebody_1.dds` is usually located in `<texture_mod>/textures/actors/character/female/`.  
-After copying, the new path is: `<dbd_config_mod>/textures/dbd/<texture_profile>/actors/character/female/`
+      After copying, the new path is: `<dbd_config_mod>/textures/dbd/<texture_profile>/actors/character/female/`
     
 
 ⚠️ **Important rules:**
 
 *   The name of the profile is used to refer to the textures in configs; choose descriptive names.
-    
 *   Names starting with `.` are **private** and will be excluded from wildcard selection.
-    
+
 ## Bodyslide Presets
 
 To register Bodyslide presets:
 
-1.  Locate the `.xml` file of the preset you installed.
-    
-2.  Copy it into:
-    
-    `Data/SKSE/DBD/Female`
-    
-    or:
-    
-    `Data/SKSE/DBD/Male`
-    
-    depending on the intended gender.
-    
+1. If not done already, download and install or locate the location of your personal BodySlide preset.
+2. Open your Preset mod and navigate to `CalienteTools\BodySlide\SliderPresets` to locate the `preset.xml` file of the preset you want to use.
+3. Copy it into either `Data/SKSE/DBD/Female` or `Data/SKSE/DBD/Male` (depending on the sex the preset is intended for).
 
 ⚠️ **Important rules:**
 
 *   The `.xml` filename is used as the preset name in configs; choose descriptive names.
-    
 *   Regenerate all Bodyslide outputs using the **Zero Slider** default preset to ensure morphs work correctly.
-    
 *   Names starting with `.` are **private** and excluded from wildcard selection.
- 
 
 # Configuration Files
 
 Configuration files define:
 
-*   **Which actors** are targeted.
-    
-*   **Which sliders** (morphs) they use.
-    
-*   **Which textures** they use.
-    
+*  **Which actors** are targeted.
+*  **Which sliders** (morphs) they use.
+*  **Which textures** they use.
 
 To create one:
 
 1.  Go to: `Data/SKSE/DBD/Configurations`
-    
 2.  Create a new `.yml` file; name it however you want.
-    
 3.  You can have multiple configuration files, e.g.:
-    
     *   One per NPC/Reference.
-
     *   One per faction/race/keyword.
-
     *   One for randomizing textures for all (remaining) NPCs.
-        
 
 - - -
 
