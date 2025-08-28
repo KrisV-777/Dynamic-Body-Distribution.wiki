@@ -147,5 +147,4 @@ Textures:
 
 Using a Wildcard changes the behavior as follows:
 - *Target*: Every Actor in the game is eligible to use this config, iff there is no other (non-wilrdcard) config referencing them.
-- *Sliders/Textures*: The NPC eligible for this config will randomly selected one of the **public**ly available sets.
-    
+- *Sliders/Textures*: The NPC eligible for this config will randomly selected one of the **publicly available** sets. 
