@@ -18,7 +18,7 @@ To register body textures in DBD:
     - Replace `<texture_profile>` with a name of your choice.
     - *Example*: `femalebody_1.dds` is usually located in `<texture_mod>/textures/actors/character/female/`.  
       After copying, the new path is: `<dbd_config_mod>/textures/dbd/<texture_profile>/actors/character/female/`
-      - In essence, `textures/DBD/<texture_profile>` becomes the new `textures/` directory for actors using this profile and all textures directly used by this actor will be replaced with their `textures/dbd/<texture_profile>/...` counterpart (if it exists).
+      - In essence, `textures/DBD/<texture_profile>` becomes the new `textures/` directory for actors using this profile and all textures directly used by this actor will be replaced with their `textures/dbd/<texture_profile>/...` counterpart (if one exists).
     
 
 ⚠️ **Important rules:**
