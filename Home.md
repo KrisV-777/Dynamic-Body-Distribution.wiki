@@ -14,11 +14,9 @@ To register body textures in DBD:
     - You do not need to enable the mod in your mod manager, we only need the files and file structure.
     - You can install the same texture mod with different options each and use all of them at the same time (for different NPC) using DBD.
 2.  Open the mod in your file explorer, and navigate to the `textures` folder.
-3.  Copy **all** files in this folder to: `textures/DBD/<texture_profile>`
-    - Replace `<texture_profile>` with a name of your choice.
-    - *Example*: `femalebody_1.dds` is usually located in `<texture_mod>/textures/actors/character/female/`.  
-      After copying, the new path is: `<dbd_config_mod>/textures/dbd/<texture_profile>/actors/character/female/`
-      - In essence, `textures/DBD/<texture_profile>/` becomes the new `textures/` directory for actors using this profile and all textures for this actor will be replaced with their `textures/dbd/<texture_profile>/...` counterpart (if one exists).
+3.  Copy the `textures` folder to: `textures/DBD/` and rename it
+    - You should end up with a new file path: `textures/DBD/<texture_profile>/`
+    - In essence, `textures/DBD/<texture_profile>/` becomes the new `textures/` directory for actors using this profile and all textures for this actor will be replaced with their `textures/dbd/<texture_profile>/` counterpart (if one exists).
     
 
 ⚠️ **Important rules:**
