@@ -61,6 +61,7 @@ To create one:
 ### Example Config
 
 ```yaml
+Version: 1
 Target:
   Reference:
     - 0x14|Skyrim.esm
@@ -82,6 +83,9 @@ Textures:
 ```
 
 ## Field Breakdown
+
+### **Version**
+The version of the parser to use. This is for backwards compatibility, always use the same value as the reference guide.
 
 ### **Target**
 
