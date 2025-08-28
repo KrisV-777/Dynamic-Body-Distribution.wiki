@@ -97,7 +97,7 @@ An actor is affected if **any** of these conditions match.
 | Race | Matches actors with this face preset. |
 
 > You can combine multiple condition types; if any match, the config applies.  
-> If more than one config matches some Actor, then the config used is unspecified.
+> If more than one config matches some Actor, then the config used depends on the strictness of the match. In particular, a reference match takes precedence over an actor base one, then keyword/faction/race matches and lastly wildcard ones. If there are two configuration matching at the same level (e.g. two configurations explicitly stating a specific reference), then the used slider configuration is randomly assigned
 
 ### **Sliders**
 
