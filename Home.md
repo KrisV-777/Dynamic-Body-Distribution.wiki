@@ -73,7 +73,7 @@ Target:
     - 0x14DEF|ExampleMaster.esm
   Race:
     - 0x14GHI|ExampleLight.esl
-  Condition:
+  Conditions:
     - IsEssential == 1 AND
     - GetItemCount 00064B3D|Skyrim.esm > 0 AND
 Sliders:
