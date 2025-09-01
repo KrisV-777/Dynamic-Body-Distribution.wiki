@@ -61,8 +61,6 @@ To create one:
 
 ```yaml
 Version: 1
-RefMap:
-  - Sweetroll: 00064B3D|Skyrim.esm
 Target:
   Reference:
     - 0x14|Skyrim.esm
@@ -77,7 +75,7 @@ Target:
     - 0x14GHI|ExampleLight.esl
   Condition:
     - IsEssential == 1 AND
-    - GetItemCount Sweetroll > 0 AND
+    - GetItemCount 00064B3D|Skyrim.esm > 0 AND
 Sliders:
   - bodyslide_preset01
   - bodyslide_preset02
