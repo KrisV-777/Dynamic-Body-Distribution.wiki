@@ -61,6 +61,8 @@ To create one:
 
 ```yaml
 Version: 1
+RefMap:
+  - Sweetroll: 00064B3D|Skyrim.esm
 Target:
   Reference:
     - 0x14|Skyrim.esm
@@ -73,6 +75,9 @@ Target:
     - 0x14DEF|ExampleMaster.esm
   Race:
     - 0x14GHI|ExampleLight.esl
+  Condition:
+    - IsEssential == 1 AND
+    - GetItemCount Sweetroll > 0 AND
 Sliders:
   - bodyslide_preset01
   - bodyslide_preset02
@@ -100,7 +105,13 @@ An actor is affected if **any** of these conditions match.
 | Race | Matches actors with this face preset. |
 
 > You can combine multiple condition types; if any match, the config applies.  
-> If more than one config matches some Actor, then the config used depends on the strictness of the match. In particular, a reference match takes precedence over an actor base one, then keyword/faction/race matches and lastly wildcard ones. If there are two configuration matching at the same level (e.g. two configurations explicitly stating a specific reference), then the used profiles are randomly assigned among the union of all matching configurations.
+> If more than one config matches some Actor, then the config used depends on the strictness of the match. In particular, a reference match takes precedence over an actor base one, then keyword/faction matches, then race and lastly wildcards. If there are two configuration matching at the same level (e.g. two configurations explicitly stating a specific reference), then the configuration deciding on the used profile is chosen randomly.
+
+#### Conditions
+
+Conditions can be applied in addition to common target filters. In order for a profile to be applicable to some actor, they need to match at least one common target filter **and** match _all_ conditions listed here.
+
+For documentation on conditions, see [Dynamic-Dialogue-Replacer/Conditions](https://github.com/KrisV-777/Dynamic-Dialogue-Replacer/wiki/Conditions).
 
 ### **Sliders**
 
