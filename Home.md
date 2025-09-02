@@ -44,7 +44,7 @@ In case a preset `.xml` file is not read correctly, you will need to manually ve
 
 *   DBD cannot discern between different body meshes (such as CBBE and UNP), so make sure all presets of one sex are for the same body.
 *   The preset names (as seen in BodySlide) are used to refer to the slider preset in configs.  
-    * A file with only 1 preset included may also be referred to by its file name.
+    * A file with only 1 preset included may also be referred to by its file name (without extension).
 *   Regenerate all Bodyslide outputs using the **Zero Slider** default preset to ensure morphs work correctly.
 *   Files starting with `.` are **private** and excluded from wildcard selection (including all presets contained within the file).
 
