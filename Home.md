@@ -26,7 +26,8 @@ To register body textures in DBD:
 
 ## Bodyslide Presets
 
-Presets in `CalienteTools\BodySlide\SliderPresets` are automatically registered when the game starts, as long as they have a recognized `Group` field assigned to them. Default-recognized groups can be viewed [here](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml). In order to verify if a `.xml` preset includes a group, do the following:
+Presets in `CalienteTools\BodySlide\SliderPresets` are automatically registered when the game starts, as long as they have a recognized `Group` field assigned to them. Default-recognized groups can be viewed [here](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml). You can verify that all presets are read correctly by checking for errors in `Documents/My Games/Skyrim Special Edition/SKSE/DynamicBodyDistribution.log`.  
+In case a preset `.xml` file is not read correctly, you will need to manually verify it. To do so, follow these steps:
 
 1. Open the `.xml` file in your preferred text editor.
 2. For each `Preset` node, search for line that looks similar to:
@@ -35,14 +36,16 @@ Presets in `CalienteTools\BodySlide\SliderPresets` are automatically registered 
     - Either `f` (for female) or `m` (for male).
     - The fields are case-insensitive, so `CBBE` and `cBBe` refer to the same group.
 4. If no `Group` field can be found (or none of its values are recognized), the preset will *not* be loaded. In this case you have these options:  
-    - Manually assign a group in BodySlide
-    - Move the `.xml` file to either `Data/SKSE/DBD/Sliders/Female` or `Data/SKSE/DBD/Sliders/Male` to manually register it.
-    - Create a new `.yml` next to the [default configuration file](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml) and add a new group definition present in the respective preset.
-      - Care for ambiguity, if the group is not uniquely reserved for male/female outfits, you may end up with false assignments in other presets.
+    - Manually assign a group in BodySlide (or through your text editor).
+    - Manually register the `.xml` file by moving the to either `Data/SKSE/DBD/Sliders/Female` or `Data/SKSE/DBD/Sliders/Male`.
+    - Create a new `.yml` file next to the [default configuration](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml) to define a new group assignment.
+      - **Care for ambiguity**: If the group is not uniquely reserved for male/female outfits, you may end up with a body preset meant for male bodies being used on a female actor.
 
 ⚠️ **Important rules:**
 
-*   The preset names are used to refer to the slider preset in configs.
+*   DBD cannot discern between different body meshes (such as CBBE and UNP), so make sure all presets of one sex are for the same body.
+*   The preset names (as seen in BodySlide) are used to refer to the slider preset in configs.  
+    * A file with only 1 preset included may also be referred to by its file name.
 *   Regenerate all Bodyslide outputs using the **Zero Slider** default preset to ensure morphs work correctly.
 *   Files starting with `.` are **private** and excluded from wildcard selection (including all presets contained within the file).
 
