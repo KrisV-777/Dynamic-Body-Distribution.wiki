@@ -28,15 +28,17 @@ To register body textures in DBD:
 
 Presets in `CalienteTools\BodySlide\SliderPresets` are automatically registered when the game starts, as long as they have a recognized `Group` field assigned to them. Default-recognized groups can be viewed [here](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml). In order to verify if a `.xml` preset includes a group, do the following:
 
-1. Open the `.xml` file in your preferred mod manager.
+1. Open the `.xml` file in your preferred text editor.
 2. For each `Preset` node, search for line that looks similar to:
     `<Group name="CBBE"/>`
-3. If the name value (here: `CBBE`) can be found in the configuration file, it is recognized under the stated sex (either `f` (for female) or `m` (for male). The fields are case-insensitive, so `CBBE` and `cBBe` refer to the same group.
-4. If no `Group` field can be found, the preset will *not* be recognized. In this case you have these options:
-  - Manually assign a group in BodySlide
-  - Move the `.xml` file to either `Data/SKSE/DBD/Sliders/Female` or `Data/SKSE/DBD/Sliders/Male` to manually register it.
-  - Create a new `.yml` next to the [default configuration file](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml) and add a new group definition present in the respective preset.
-    - Care for ambiguity, if the group is not uniquely reserved for male/female outfits, you may end up with false assignments in other presets.
+3. If the name value (here: `CBBE`) can be found in the [configuration file](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml), it is recognized under the stated sex.
+    - Either `f` (for female) or `m` (for male).
+    - The fields are case-insensitive, so `CBBE` and `cBBe` refer to the same group.
+4. If no `Group` field can be found (or none of its values are recognized), the preset will *not* be loaded. In this case you have these options:  
+    - Manually assign a group in BodySlide
+    - Move the `.xml` file to either `Data/SKSE/DBD/Sliders/Female` or `Data/SKSE/DBD/Sliders/Male` to manually register it.
+    - Create a new `.yml` next to the [default configuration file](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml) and add a new group definition present in the respective preset.
+      - Care for ambiguity, if the group is not uniquely reserved for male/female outfits, you may end up with false assignments in other presets.
 
 ⚠️ **Important rules:**
 
