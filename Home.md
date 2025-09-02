@@ -35,7 +35,7 @@ In case a preset `.xml` file is not read correctly, you will need to manually ve
     - Either `f` (for female) or `m` (for male).
     - The fields are case-insensitive, so `CBBE` and `cBBe` refer to the same group.
 4. If no `Group` field can be found (or none of its values are recognized), the preset will *not* be loaded. In this case you have these options:  
-    - Manually assign a group in BodySlide (or through your text editor).
+    - Manually assign a group through your text editor (or BodySlide).
     - Manually register the preset by moving the to either `Data/SKSE/DBD/Sliders/Female` or `Data/SKSE/DBD/Sliders/Male`.
     - Create a new `.yml` file next to the [default configuration](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml) to define a new group assignment.
       - **Care for ambiguity**: If the group is not uniquely reserved for male/female outfits, you may end up with a body preset meant for male bodies being used on a female actor.
