@@ -30,8 +30,7 @@ Presets in `CalienteTools\BodySlide\SliderPresets` are automatically registered 
 In case a preset `.xml` file is not read correctly, you will need to manually verify it. To do so, follow these steps:
 
 1. Open the `.xml` file in your preferred text editor.
-2. For each `Preset` node, search for line that looks similar to:
-    `<Group name="CBBE"/>`
+2. For each `Preset` node, search for line that looks similar to `<Group name="CBBE"/>`.
 3. If the name value (here: `CBBE`) can be found in the [configuration file](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml), it is recognized under the stated sex.
     - Either `f` (for female) or `m` (for male).
     - The fields are case-insensitive, so `CBBE` and `cBBe` refer to the same group.
