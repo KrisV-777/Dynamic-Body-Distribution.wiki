@@ -26,7 +26,7 @@ To register body textures in DBD:
 
 ## Bodyslide Presets
 
-Presets in `CalienteTools\BodySlide\SliderPresets` are automatically registered when the game starts, as long as they have a recognized `Group` field assigned to them. Default-recognized groups can be viewed [here](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml). You can verify that all presets are read correctly by checking for errors in `Documents/My Games/Skyrim Special Edition/SKSE/DynamicBodyDistribution.log`.  
+Presets in `CalienteTools\BodySlide\SliderPresets` are automatically registered when the game starts, as long as they have a recognized `Group` field assigned to them. Default-recognized groups can be viewed [here](https://github.com/KrisV-777/Dynamic-Body-Distribution/blob/master/dist/SKSE/DBD/SliderConfig/DefaultConfig.yml). You can control that all presets are read correctly by checking for errors in `Documents/My Games/Skyrim Special Edition/SKSE/DynamicBodyDistribution.log`.  
 In case a preset `.xml` file is not read correctly, you will need to manually verify it. To do so, follow these steps:
 
 1. Open the `.xml` file in your preferred text editor.
